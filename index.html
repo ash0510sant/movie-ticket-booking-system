@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Ticket Booking System</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="logo">MTBS</div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#" class="active">Home</a></li>
+                <li><a href="#">Movies</a></li>
+                <li><a href="#">Theaters</a></li>
+                <li><a href="#">News</a></li>
+            </ul>
+        </nav>
+        <div class="header-icons">
+            <span>🛒</span>
+            <span>❓</span>
+            <div class="profile-pic">U</div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <div class="main-content">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="filter-section">
+                <h3>Categories</h3>
+                <div class="filter-option">
+                    <input type="checkbox" id="adventure">
+                    <label for="adventure">Adventure</label>
+                </div>
+                <div class="filter-option">
+                    <input type="checkbox" id="action" checked>
+                    <label for="action">Action</label>
+                </div>
+                <div class="filter-option">
+                    <input type="checkbox" id="animation">
+                    <label for="animation">Animation</label>
+                </div>
+                <div class="filter-option">
+                    <input type="checkbox" id="comedy" checked>
+                    <label for="comedy">Comedy</label>
+                </div>
+                <div class="filter-option">
+                    <input type="checkbox" id="scifi">
+                    <label for="scifi">Science Fiction</label>
+                </div>
+                <div class="filter-option">
+                    <input type="checkbox" id="thriller">
+                    <label for="thriller">Thriller</label>
+                </div>
+                <div class="filter-option">
+                    <input type="checkbox" id="history" checked>
+                    <label for="history">History</label>
+                </div>
+                <div class="filter-option">
+                    <input type="checkbox" id="documentary">
+                    <label for="documentary">Documentary</label>
+                </div>
+                <div class="filter-option">
+                    <input type="checkbox" id="fantasy">
+                    <label for="fantasy">Fantasy</label>
+                </div>
+            </div>
+
+            <div class="filter-section">
+                <h3>Language</h3>
+                <div class="filter-option">
+                    <input type="checkbox" id="english" checked>
+                    <label for="english">English</label>
+                </div>
+                <div class="filter-option">
+                    <input type="checkbox" id="spanish">
+                    <label for="spanish">Spanish</label>
+                </div>
+                <div class="filter-option">
+                    <input type="checkbox" id="hindi">
+                    <label for="hindi">Hindi</label>
+                </div>
+            </div>
+
+            <div class="filter-section">
+                <h3>Time</h3>
+                <div class="filter-option">
+                    <input type="radio" name="time" id="morning" checked>
+                    <label for="morning">Morning</label>
+                </div>
+                <div class="filter-option">
+                    <input type="radio" name="time" id="night">
+                    <label for="night">Night</label>
+                </div>
+            </div>
+
+            <button class="apply-filters">Apply Filters</button>
+        </aside>
+
+        <!-- Movies Section -->
+        <main class="movies-section">
+            <!-- Featured Movie -->
+            <div class="featured-movie">
+                <div class="upcoming-badge">Upcoming Movie</div>
+                <div class="featured-actions">
+                    <a href="#" class="btn btn-primary">Book Now</a>
+                    <a href="#" class="btn btn-secondary">Play Trailer</a>
+                </div>
+            </div>
+
+            <!-- Movie Grid -->
+            <div class="movie-grid">
+                <div class="movie-card" onclick="selectMovie('jurassic')">
+                    <div class="movie-poster">🦕</div>
+                    <div class="movie-info">
+                        <div class="movie-title">Jurassic World</div>
+                        <div class="movie-details">Screen • Platinum</div>
+                        <div class="movie-price">
+                            <span class="price">15$</span>
+                            <button class="buy-btn">Buy Tickets</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="movie-card" onclick="selectMovie('vikram')">
+                    <div class="movie-poster">🎭</div>
+                    <div class="movie-info">
+                        <div class="movie-title">Vikram</div>
+                        <div class="movie-details">Screen • Gold</div>
+                        <div class="movie-price">
+                            <span class="price">10$</span>
+                            <button class="buy-btn">Buy Tickets</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="movie-card" onclick="selectMovie('firestarter')">
+                    <div class="movie-poster">🔥</div>
+                    <div class="movie-info">
+                        <div class="movie-title">Firestarter</div>
+                        <div class="movie-details">Screen • Silver</div>
+                        <div class="movie-price">
+                            <span class="price">5$</span>
+                            <button class="buy-btn">Buy Tickets</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="movie-card" onclick="selectMovie('spiderman')">
+                    <div class="movie-poster">🕷️</div>
+                    <div class="movie-info">
+                        <div class="movie-title">Spider-Man</div>
+                        <div class="movie-details">Screen • Premium</div>
+                        <div class="movie-price">
+                            <span class="price">12$</span>
+                            <button class="buy-btn">Buy Tickets</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="movie-card" onclick="selectMovie('batman')">
+                    <div class="movie-poster">🦇</div>
+                    <div class="movie-info">
+                        <div class="movie-title">The Batman</div>
+                        <div class="movie-details">Screen • IMAX</div>
+                        <div class="movie-price">
+                            <span class="price">18$</span>
+                            <button class="buy-btn">Buy Tickets</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="movie-card" onclick="selectMovie('marvel')">
+                    <div class="movie-poster">⚡</div>
+                    <div class="movie-info">
+                        <div class="movie-title">Thor: Love & Thunder</div>
+                        <div class="movie-details">Screen • Gold</div>
+                        <div class="movie-price">
+                            <span class="price">14$</span>
+                            <button class="buy-btn">Buy Tickets</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
